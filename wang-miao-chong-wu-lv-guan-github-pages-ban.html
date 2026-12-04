@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>汪喵家寵物旅館 — GitHub Pages 預覽版</title>
+<style>
+:root{--cream:#FFFBF2;--cream2:#FFF4E0;--orange:#E67E22;--orange2:#F39C4A;--orangeLight:#FEF0DC;--green:#5A8F3E;--greenDark:#3E6B2A;--greenLight:#EAF3E2;--brown:#3D2B1F;--brown2:#6B5744;--line:#EADFC8;--card:#FFFFFF;--radius:20px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--cream);color:var(--brown);line-height:1.65}
+a{color:inherit}button,[role="button"],select,input{ min-height:44px }
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.topbar{position:sticky;top:0;z-index:20;background:rgba(255,251,242,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand-text{line-height:1.15}.brand-text strong{font-size:20px;letter-spacing:.02em}.brand-text span{display:block;font-size:12px;color:var(--greenDark);font-weight:700;letter-spacing:.12em}
+.nav{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.nav a{text-decoration:none;font-size:14px;font-weight:600;padding:10px 12px;border-radius:999px}.nav a:hover{background:var(--orangeLight)}
+.badge{display:inline-flex;align-items:center;gap:6px;background:var(--brown);color:#fff;font-size:12px;font-weight:700;padding:6px 12px;border-radius:999px}
+.hero{padding:42px 0 28px;background:radial-gradient(600px 300px at 85% 0%, #FFE8C2 0%, transparent 60%),linear-gradient(180deg,#FFFBF2 0%,#FFF7E8 100%)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:center}
+h1{font-size:42px;line-height:1.15;margin:14px 0 12px;letter-spacing:-.02em}h1 em{font-style:normal;color:var(--orange)}
+.lead{font-size:17px;color:var(--brown2);margin:0 0 20px}
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:999px;font-weight:800;text-decoration:none;border:1.5px solid transparent;cursor:pointer;font-size:15px}
+.btn-primary{background:var(--orange);color:#fff}.btn-primary:hover{background:#D96F14}
+.btn-outline{background:#fff;border-color:var(--line);color:var(--brown)}
+.btn-green{background:var(--green);color:#fff}
+.hero-card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:22px;box-shadow:0 12px 32px rgba(61,43,31,.08)}
+.hero-card h3{margin:0 0 6px;font-size:16px}.hero-card p{margin:0;color:var(--brown2);font-size:14px}
+.mini-stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.mini-stats div{background:var(--cream);border:1px solid var(--line);border-radius:14px;padding:12px}.mini-stats b{display:block;font-size:18px}.mini-stats span{font-size:12px;color:var(--brown2)}
+.notice{margin:18px 0 0;background:#FFF3D6;border:1px solid #F2D492;border-radius:14px;padding:14px 16px;font-size:14px}
+.notice strong{color:#8A5A00}
+section{padding:36px 0}h2{font-size:28px;line-height:1.25;margin:0 0 8px} .sub{color:var(--brown2);margin:0 0 20px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.card h3{margin:0 0 8px;font-size:18px}.card p{margin:0;color:var(--brown2);font-size:15px}
+.tag{display:inline-block;font-size:12px;font-weight:800;padding:4px 10px;border-radius:999px;margin-bottom:10px}
+.tag-o{background:var(--orangeLight);color:#9A4E00}.tag-g{background:var(--greenLight);color:var(--greenDark)}
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:18px}
+table{width:100%;border-collapse:collapse;min-width:620px;font-size:15px}th,td{padding:13px 14px;text-align:left;border-bottom:1px solid #F1E8D3}th{background:var(--cream2);font-size:13px;letter-spacing:.04em}td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}tr:last-child td{border-bottom:none}
+.calc{background:var(--brown);color:#FFF8EC;border-radius:26px;padding:26px}
+.calc h2{color:#fff}.calc .sub{color:#E8DCC8}
+.calc-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:20px}
+.panel{background:#fff;color:var(--brown);border-radius:18px;padding:20px}
+label{font-size:13px;font-weight:700;display:block;margin:14px 0 6px}label:first-child{margin-top:0}
+select,input[type="number"],input[type="date"]{width:100%;padding:10px 12px;border:1.5px solid var(--line);border-radius:12px;font-size:16px;background:#fff;color:var(--brown)}
+.seg{display:flex;gap:8px}.seg button{flex:1;padding:12px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font-weight:800;cursor:pointer;font-size:15px}.seg button.active{background:var(--orange);color:#fff;border-color:var(--orange)}
+.seg.green button.active{background:var(--green);border-color:var(--green)}
+.check{display:flex;align-items:flex-start;gap:10px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;margin-top:8px;cursor:pointer}.check input{width:20px;height:20px;min-height:20px;margin-top:2px;accent-color:var(--orange)}
+.result{background:#2A1E14;border:1px solid #574434;border-radius:18px;padding:20px}
+.result-row{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px dashed #574434;font-size:14px}.result-row:last-of-type{border:none}
+.total{font-size:34px;font-weight:900;line-height:1;margin:10px 0 4px;color:#FFC46B}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px}.step b{width:32px;height:32px;display:grid;place-items:center;background:var(--green);color:#fff;border-radius:50%;margin-bottom:10px}.step h4{margin:0 0 6px;font-size:15px}.step p{margin:0;font-size:13px;color:var(--brown2)}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--brown2);font-size:14px}
+.pill-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.pill{font-size:13px;background:#fff;border:1px solid var(--line);padding:6px 12px;border-radius:999px}
+.hidden{display:none!important}
+@media(max-width:860px){.hero-grid,.calc-grid,.grid2{grid-template-columns:1fr}.grid3{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}h1{font-size:32px}.nav{display:none}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}.mini-stats{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap topbar-inner">
+<a class="brand" href="#top" aria-label="汪喵家寵物旅館">
+<svg width="52" height="52" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#FFF4E0" stroke="#EADFC8"/><path d="M22 38 L28 16 L42 28 Z" fill="#E67E22"/><path d="M78 38 L72 16 L58 28 Z" fill="#E67E22"/><ellipse cx="50" cy="56" rx="30" ry="26" fill="#fff" stroke="#3D2B1F" stroke-width="2"/><circle cx="40" cy="52" r="3.5" fill="#3D2B1F"/><circle cx="60" cy="52" r="3.5" fill="#3D2B1F"/><ellipse cx="50" cy="60" rx="5" ry="4" fill="#E67E22"/><path d="M44 68 Q50 73 56 68" fill="none" stroke="#3D2B1F" stroke-width="2" stroke-linecap="round"/><circle cx="28" cy="68" r="10" fill="#5A8F3E" opacity=".18"/><text x="50" y="92" text-anchor="middle" font-size="9" font-weight="800" fill="#3E6B2A">PET HOTEL</text></svg>
+<span class="brand-text"><strong>汪喵家寵物旅館</strong><span>汪喵 PET HOTEL</span></span>
+</a>
+<nav class="nav"><a href="#branches">兩館介紹</a><a href="#services">住宿・安親</a><a href="#pricing">價目表</a><a href="#calculator">費用試算</a><a href="#flow">預約流程</a></nav>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+<span class="badge">● GitHub Pages 預覽展示版 — 單一 HTML・免後端</span>
+<div class="hero-grid">
+<div>
+<h1>讓毛孩住得安心，<br>你出門也<em>放心</em>。</h1>
+<p class="lead">汪喵家寵物旅館提供狗狗住宿與日間安親，兩館皆可預約。先在這頁看價目、用試算器估費用，正式預約再洽店家確認檔期。</p>
+<div class="hero-actions"><a class="btn btn-primary" href="#calculator">立即試算費用 →</a><a class="btn btn-outline" href="#pricing">查看完整價目表</a></div>
+<div class="pill-list"><span class="pill">🏠 住宿贈散步 2 次／日</span><span class="pill">🌿 長住 20 日 95 折・30 日 9 折</span><span class="pill">📍 新店店 ・ 永和店</span></div>
+<div class="notice"><strong>展示版說明：</strong>此頁為 GitHub Pages 靜態預覽，預約表單僅供試填與試算，<strong>不會送出、不會存檔</strong>。按「下載此頁」取得的單一 HTML 檔，改名 <code>index.html</code> 放進 GitHub Pages repo 即可直接運作，不需伺服器或資料庫。</div>
+</div>
+<div class="hero-card">
+<svg viewBox="0 0 320 180" width="100%" role="img" aria-label="橘耳狗狗與貓咪插圖"><rect width="320" height="180" rx="16" fill="#EAF3E2"/><circle cx="255" cy="38" r="22" fill="#F9C86A"/><ellipse cx="130" cy="118" rx="62" ry="42" fill="#fff" stroke="#3D2B1F" stroke-width="2.5"/><path d="M82 92 L88 58 L112 78 Z" fill="#E67E22"/><path d="M178 92 L172 58 L148 78 Z" fill="#E67E22"/><circle cx="112" cy="108" r="5" fill="#3D2B1F"/><circle cx="150" cy="108" r="5" fill="#3D2B1F"/><ellipse cx="131" cy="120" rx="7" ry="5.5" fill="#E67E22"/><path d="M118 136 Q131 144 144 136" fill="none" stroke="#3D2B1F" stroke-width="2.5" stroke-linecap="round"/><ellipse cx="232" cy="128" rx="34" ry="26" fill="#FFF4E0" stroke="#3D2B1F" stroke-width="2.5"/><path d="M208 112 L212 92 L226 104 Z" fill="#5A8F3E"/><path d="M256 112 L252 92 L238 104 Z" fill="#5A8F3E"/><circle cx="222" cy="124" r="3.5" fill="#3D2B1F"/><circle cx="242" cy="124" r="3.5" fill="#3D2B1F"/><path d="M228 134 Q232 137 236 134" fill="none" stroke="#3D2B1F" stroke-width="2" stroke-linecap="round"/><text x="160" y="168" text-anchor="middle" font-size="13" font-weight="800" fill="#3E6B2A">汪喵 Pet Hotel ・ 新店 / 永和</text></svg>
+<h3 style="margin-top:14px">先試算，再預約</h3><p>選分店、填體重、選住宿晚數或安親時數，加購即時加總。價格邏輯與正式版相同，方便你先抓預算。</p>
+<div class="mini-stats"><div><b>安親 NT$400 起</b><span>4 小時・依體重</span></div><div><b>住宿 NT$850 起</b><span>每晚・依體重</span></div><div><b>2 館</b><span>新店店 / 永和店</span></div><div><b>2 次散步</b><span>住宿每日贈送</span></div></div>
+</div>
+</div>
+</div></div>
+
+<section id="branches"><div class="wrap"><h2>兩館，同一份價目表</h2><p class="sub">預約時先選分店，後續日期、照顧者與行事曆都依分店分開管理。兩館收費標準相同。</p>
+<div class="grid2">
+<article class="card"><span class="tag tag-o">新店店</span><h3>新店店</h3><p>適合新店與鄰近地區的飼主接送。提供住宿與安親，住宿每日含散步 2 次，入住期間可查看照護日記。</p><div class="pill-list"><span class="pill">住宿</span><span class="pill">安親 4h / 8h</span><span class="pill">散步加購</span></div></article>
+<article class="card"><span class="tag tag-g">永和店</span><h3>永和店</h3><p>適合永和、中和一帶的飼主接送。服務與價目與新店店相同，預約與名額獨立計算，不會與新店店混在一起。</p><div class="pill-list"><span class="pill">住宿</span><span class="pill">安親 4h / 8h</span><span class="pill">照護日記</span></div></article>
+</div></div></section>
+
+<section id="services" style="background:#fff;border-block:1px solid var(--line)"><div class="wrap"><h2>住宿與安親，怎麼選？</h2><p class="sub">出遠門選住宿，白天上班或臨時有事選安親。兩者都可依毛孩習性、用藥與餵食需求客製照顧。</p>
+<div class="grid2">
+<article class="card"><span class="tag tag-o">🌙 住宿 Lodging</span><h3>過夜住宿 — 每晚計價</h3><p>依體重 NT$850–1,700／晚，每日贈送散步 2 次。連住 20 日以上 95 折、30 日以上 9 折（以住宿費計算）。實際入住／退住時間不同時，正式版會自動重算晚數與折扣。</p></article>
+<article class="card"><span class="tag tag-g">☀️ 安親 Daycare</span><h3>日間安親 — 4 小時 / 8 小時</h3><p>4 小時 NT$400–700（不散步）、8 小時 NT$650–950（含散步 1 次），依體重 7 級距計價。適合白天託顧、社會化活動與短時照顧，可再加購散步與其他照護服務。</p></article>
+</div>
+<div class="grid3" style="margin-top:16px">
+<div class="card"><h3>🍽️ 餵食照顧</h3><p>依飼主填寫的餵食注意事項執行。加購：熟食調理 NT$50／日；雞肉鮮食小份 NT$50、大份 NT$110；牛肉鮮食小份 NT$70、大份 NT$140。</p></div>
+<div class="card"><h3>💊 用藥協助</h3><p>預約時註明是否用藥、藥名與時間，照顧者依紀錄協助，並寫入照護日記供飼主查看。餵藥／擦藥／點藥 NT$50–100／次。</p></div>
+<div class="card"><h3>🪥 日常照護加購</h3><p>刷牙 NT$50／次、餵／擦／點藥 NT$50–100／次、額外散步 NT$100–200／次（依體重），皆可於試算器勾選計入。</p></div>
+</div></div></section>
+
+<section id="pricing"><div class="wrap"><h2>完整價目表</h2><p class="sub">以下金額為新台幣，依毛孩體重級距計價。體重以飼主預約填寫為預估，到場後正式版會依現場量測更新報價並請飼主確認。</p>
+<div class="table-wrap"><table><thead><tr><th>體重級距</th><th class="num">安親 4 小時<br><span style="font-weight:600;color:var(--brown2)">不散步</span></th><th class="num">安親 8 小時<br><span style="font-weight:600;color:var(--brown2)">含散步 ×1</span></th><th class="num">住宿／每晚</th><th class="num">散步加購／次</th></tr></thead><tbody>
+<tr><td>0.1 – 4.0 kg</td><td class="num">NT$400</td><td class="num">NT$650</td><td class="num">NT$850</td><td class="num">NT$100</td></tr>
+<tr><td>4.1 – 9.0 kg</td><td class="num">NT$450</td><td class="num">NT$700</td><td class="num">NT$950</td><td class="num">NT$100</td></tr>
+<tr><td>9.1 – 14.0 kg</td><td class="num">NT$500</td><td class="num">NT$750</td><td class="num">NT$1,050</td><td class="num">NT$150</td></tr>
+<tr><td>14.1 – 19.0 kg</td><td class="num">NT$550</td><td class="num">NT$800</td><td class="num">NT$1,150</td><td class="num">NT$150</td></tr>
+<tr><td>19.1 – 24.0 kg</td><td class="num">NT$600</td><td class="num">NT$850</td><td class="num">NT$1,250</td><td class="num">NT$150</td></tr>
+<tr><td>24.1 – 30.0 kg</td><td class="num">NT$650</td><td class="num">NT$900</td><td class="num">NT$1,500</td><td class="num">NT$200</td></tr>
+<tr><td>≥ 30.1 kg</td><td class="num">NT$700</td><td class="num">NT$950</td><td class="num">NT$1,700</td><td class="num">NT$200</td></tr>
+</tbody></table></div>
+<h3 style="margin:22px 0 10px;font-size:19px">加購項目</h3>
+<div class="table-wrap"><table><thead><tr><th>加購項目</th><th class="num">金額</th><th>說明</th></tr></thead><tbody>
+<tr><td>熟食調理</td><td class="num">NT$50</td><td>／日</td></tr>
+<tr><td>餵藥／擦藥／點藥</td><td class="num">NT$50 – 100</td><td>／次，依項目確認</td></tr>
+<tr><td>刷牙</td><td class="num">NT$50</td><td>／次</td></tr>
+<tr><td>雞肉鮮食</td><td class="num">小份 NT$50・大份 NT$110</td><td>／份</td></tr>
+<tr><td>牛肉鮮食</td><td class="num">小份 NT$70・大份 NT$140</td><td>／份</td></tr>
+<tr><td>額外散步</td><td class="num">NT$100 – 200</td><td>／次，依體重級距（見上表）</td></tr>
+</tbody></table></div>
+<p style="font-size:14px;color:var(--brown2);margin-top:12px">加購與優惠：住宿每日<strong>贈送散步 2 次</strong>，額外散步才計加購價；安親 4 小時<strong>不含散步</strong>、8 小時<strong>含散步 1 次</strong>；住宿連住 <strong>20 日以上 95 折、30 日以上 9 折</strong>（折扣以住宿費計算）。</p>
+</div></section>
+
+<section id="calculator" style="padding-top:8px"><div class="wrap"><div class="calc">
+<h2>💰 費用試算器 — 純前端，即時計算</h2><p class="sub">不用登入、不存資料。改任何欄位就會即時更新，適合傳給家人一起估預算。</p>
+<div class="calc-grid">
+<div class="panel">
+<label>選擇分店</label><div class="seg green" id="branchSeg"><button type="button" data-branch="新店店" class="active">新店店</button><button type="button" data-branch="永和店">永和店</button></div>
+<label>服務類型</label><div class="seg" id="serviceSeg"><button type="button" data-service="lodging" class="active">🌙 住宿</button><button type="button" data-service="daycare">☀️ 安親</button></div>
+<label for="weight">毛孩體重（kg）</label><input id="weight" type="number" min="0.5" max="60" step="0.1" value="6.5">
+<div id="lodgingFields"><label for="nights">住宿晚數</label><input id="nights" type="number" min="1" max="90" step="1" value="3"><label for="checkin">入住日期（僅供試算顯示）</label><input id="checkin" type="date"></div>
+<div id="daycareFields" class="hidden"><label>安親方案</label><div class="seg" id="hoursSeg"><button type="button" data-hours="4" class="active">4 小時</button><button type="button" data-hours="8">8 小時</button></div><label for="days">安親天數</label><input id="days" type="number" min="1" max="30" step="1" value="1"></div>
+<label>額外散步加購（住宿已含每日 2 次免費散步）</label><label class="check"><input type="checkbox" id="walkCheck"><span>加購額外散步 <small id="walkHint" style="color:var(--brown2)"></small></span></label>
+<label for="walkTimes">額外散步總次數</label><input id="walkTimes" type="number" min="0" max="60" step="1" value="1" disabled>
+
+<label style="margin-top:18px">其他加購（依原價目表）</label>
+<label class="check"><input type="checkbox" id="cookedCheck"><span>熟食調理（NT$50／日）</span></label>
+<label for="cookedDays">熟食調理天數</label><input id="cookedDays" type="number" min="0" max="90" step="1" value="1" disabled>
+<label class="check"><input type="checkbox" id="medCheck"><span>餵藥／擦藥／點藥（NT$50–100／次）</span></label>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><div><label for="medPrice">單次金額</label><select id="medPrice" disabled><option value="50">NT$50</option><option value="100">NT$100</option></select></div><div><label for="medTimes">次數</label><input id="medTimes" type="number" min="0" max="90" step="1" value="1" disabled></div></div>
+<label class="check"><input type="checkbox" id="brushCheck"><span>刷牙（NT$50／次）</span></label>
+<label for="brushTimes">刷牙次數</label><input id="brushTimes" type="number" min="0" max="90" step="1" value="1" disabled>
+<label class="check"><input type="checkbox" id="chickenCheck"><span>雞肉鮮食</span></label>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><div><label for="chickenSize">份量</label><select id="chickenSize" disabled><option value="50">小份 NT$50</option><option value="110">大份 NT$110</option></select></div><div><label for="chickenQty">份數</label><input id="chickenQty" type="number" min="0" max="90" step="1" value="1" disabled></div></div>
+<label class="check"><input type="checkbox" id="beefCheck"><span>牛肉鮮食</span></label>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><div><label for="beefSize">份量</label><select id="beefSize" disabled><option value="70">小份 NT$70</option><option value="140">大份 NT$140</option></select></div><div><label for="beefQty">份數</label><input id="beefQty" type="number" min="0" max="90" step="1" value="1" disabled></div></div>
+<p style="font-size:13px;color:var(--brown2);margin:14px 0 0">餵／擦／點藥原價為 NT$50–100／次，試算請先選單次金額，正式金額由店家依項目確認。用藥內容與時間請於正式預約時註明。</p>
+</div>
+<div class="result" aria-live="polite">
+<div style="font-size:13px;letter-spacing:.08em;font-weight:800;color:#FFC46B">ESTIMATE ・ 試算結果</div>
+<div class="total" id="totalText">NT$2,850</div><div id="tierText" style="font-size:14px;color:#E8DCC8">新店店 ・ 住宿 ・ 4.1 – 9.0 kg 級距</div>
+<div style="margin-top:14px"><div class="result-row"><span id="baseLabel">住宿費</span><strong id="baseText">—</strong></div><div class="result-row"><span>長住折扣</span><strong id="discountText">—</strong></div><div class="result-row"><span>散步加購</span><strong id="walkText">—</strong></div><div class="result-row"><span>其他加購</span><strong id="addonText">—</strong></div><div class="result-row"><span>應付總額</span><strong id="finalText">—</strong></div></div>
+<button class="btn btn-primary" type="button" id="downloadBtn" style="width:100%;margin-top:16px">⬇ 下載此頁（單一 HTML）</button>
+<p style="font-size:12px;color:#CBBFA8;margin:10px 0 0;line-height:1.6">下載後將檔案改名為 <b>index.html</b>，放進 GitHub repository 並開啟 Pages 即可公開展示。此試算不代表正式預約，實際金額以店家依現場體重與實際入住／退住時間確認為準。</p>
+</div>
+</div></div></div></section>
+
+<section id="flow"><div class="wrap"><h2>正式版功能流程（展示）</h2><p class="sub">以下為正式營運版的流程示意。此 GitHub Pages 版僅展示介面與試算，不含登入、資料庫與後台，送出預約請洽店家。</p>
+<div class="steps">
+<div class="step"><b>1</b><h4>註冊與毛孩檔案</h4><p>填飼主資料與毛孩名字、品種、體重、習性、興趣、餵食與用藥資訊，下次自動帶入。</p></div>
+<div class="step"><b>2</b><h4>選館預約＋即時報價</h4><p>先選新店／永和，再選住宿或安親與日期，自填體重即時顯示報價。</p></div>
+<div class="step"><b>3</b><h4>管理者確認</h4><p>預約送出為待確認，管理者確認後成立；未到累計超過 2 次將封鎖預約。</p></div>
+<div class="step"><b>4</b><h4>到場更新與確認</h4><p>依現場體重與實際入住／退住時間自動重算，飼主確認新報價後定案。</p></div>
+<div class="step"><b>5</b><h4>行事曆與照護日記</h4><p>後台分館行事曆、毛孩標號、照顧者指派；飼主可看自家毛孩的照護日記。</p></div>
+</div>
+<div class="grid3" style="margin-top:16px">
+<div class="card"><h3>📅 分館行事曆</h3><p>新店店與永和店各自獨立行事曆，每天顯示隻數與毛孩名單，點入可看當日明細。</p></div>
+<div class="card"><h3>📊 後台管理</h3><p>正式版含預約清單、毛孩資料庫、照護日記與 CSV 報表匯出；預計收入僅最高管理者可見。</p></div>
+<div class="card"><h3>🔒 為何展示版不能預約？</h3><p>GitHub Pages 只能放靜態頁面，沒有伺服器與資料庫可存預約。要讓客人線上預約，需另備後端主機與自有網域。</p></div>
+</div></div></section>
+</main>
+<footer><div class="wrap"><strong style="color:var(--brown)">汪喵家寵物旅館 — 汪喵 Pet Hotel</strong><br>新店店 ・ 永和店｜住宿・安親・散步加購<br><span>本頁為 GitHub Pages 預覽展示版，價格以價目表與店家最終確認為準。正式預約、聯絡方式與地址請洽店家公告，本頁未列未經提供的電話、地址或 LINE 資訊。</span></div></footer>
+<script>
+(function(){
+var tiers=[{max:4,label:"0.1 – 4.0 kg",d4:400,d8:650,stay:850,walk:100},{max:9,label:"4.1 – 9.0 kg",d4:450,d8:700,stay:950,walk:100},{max:14,label:"9.1 – 14.0 kg",d4:500,d8:750,stay:1050,walk:150},{max:19,label:"14.1 – 19.0 kg",d4:550,d8:800,stay:1150,walk:150},{max:24,label:"19.1 – 24.0 kg",d4:600,d8:850,stay:1250,walk:150},{max:30,label:"24.1 – 30.0 kg",d4:650,d8:900,stay:1500,walk:200},{max:Infinity,label:"≥ 30.1 kg",d4:700,d8:950,stay:1700,walk:200}];
+var state={branch:"新店店",service:"lodging",hours:4};
+function $(id){return document.getElementById(id)} function fmt(n){return "NT$"+n.toLocaleString("zh-Hant-TW")}
+function tier(w){for(var i=0;i<tiers.length;i++){if(w<=tiers[i].max)return tiers[i]}return tiers[tiers.length-1]}
+function bindSeg(id,attr,cb){var el=$(id);el.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;el.querySelectorAll("button").forEach(function(x){x.classList.remove("active")});b.classList.add("active");cb(b.dataset[attr])})}
+bindSeg("branchSeg","branch",function(v){state.branch=v;calc()});
+bindSeg("serviceSeg","service",function(v){state.service=v;$("lodgingFields").classList.toggle("hidden",v!=="lodging");$("daycareFields").classList.toggle("hidden",v!=="daycare");calc()});
+bindSeg("hoursSeg","hours",function(v){state.hours=parseInt(v,10);calc()});
+["weight","nights","days","walkTimes","cookedDays","medTimes","brushTimes","chickenQty","beefQty"].forEach(function(id){$(id).addEventListener("input",calc)});
+["medPrice","chickenSize","beefSize"].forEach(function(id){$(id).addEventListener("change",calc)});
+function bindAddon(checkId,fieldIds){$(checkId).addEventListener("change",function(){var on=this.checked;fieldIds.forEach(function(id){$(id).disabled=!on});calc()})}
+bindAddon("walkCheck",["walkTimes"]);
+bindAddon("cookedCheck",["cookedDays"]);
+bindAddon("medCheck",["medPrice","medTimes"]);
+bindAddon("brushCheck",["brushTimes"]);
+bindAddon("chickenCheck",["chickenSize","chickenQty"]);
+bindAddon("beefCheck",["beefSize","beefQty"]);
+var d=new Date();d.setDate(d.getDate()+7);$("checkin").value=d.toISOString().slice(0,10);
+function num(id){return Math.max(0,parseInt($(id).value)||0)}
+function calc(){var w=parseFloat($("weight").value)||0;if(w<=0)w=0.5;var t=tier(w);var base=0,discount=0,walk=0,addon=0,baseLabel="";
+if(state.service==="lodging"){var n=Math.max(1,parseInt($("nights").value)||1);base=t.stay*n;baseLabel="住宿費 "+fmt(t.stay)+" × "+n+" 晚";var rate=n>=30?0.9:(n>=20?0.95:1);discount=Math.round(base*(1-rate));}
+else{var dd=Math.max(1,parseInt($("days").value)||1);var unit=state.hours===4?t.d4:t.d8;base=unit*dd;baseLabel="安親 "+state.hours+" 小時 "+(state.hours===8?"含散步×1":"不散步")+" "+fmt(unit)+" × "+dd+" 天";}
+if($("walkCheck").checked){walk=t.walk*num("walkTimes")}
+if($("cookedCheck").checked){addon+=50*num("cookedDays")}
+if($("medCheck").checked){addon+=(parseInt($("medPrice").value,10)||50)*num("medTimes")}
+if($("brushCheck").checked){addon+=50*num("brushTimes")}
+if($("chickenCheck").checked){addon+=(parseInt($("chickenSize").value,10)||50)*num("chickenQty")}
+if($("beefCheck").checked){addon+=(parseInt($("beefSize").value,10)||70)*num("beefQty")}
+$("walkHint").textContent="（"+fmt(t.walk)+"／次）";
+var total=base-discount+walk+addon;
+$("totalText").textContent=fmt(total);
+$("tierText").textContent=state.branch+" ・ "+(state.service==="lodging"?"住宿":"安親")+" ・ "+t.label+" 級距";
+$("baseLabel").textContent=baseLabel;$("baseText").textContent=fmt(base);
+$("discountText").textContent=discount>0?"− "+fmt(discount):"—";$("walkText").textContent=walk>0?fmt(walk):"—";$("addonText").textContent=addon>0?fmt(addon):"—";$("finalText").textContent=fmt(total);}
+$("downloadBtn").addEventListener("click",function(){var html="<!doctype html>\n"+document.documentElement.outerHTML;var blob=new Blob([html],{type:"text/html;charset=utf-8"});var a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="index.html";document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},400)});
+calc();
+})();
+</script>
+</body>
+</html>
